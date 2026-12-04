@@ -8,6 +8,8 @@ import { join } from "node:path";
 // bounce off the flush low carries on thin weekend books plus
 // short-covering toward the $70.63 high. Invalidation: a daily close
 // under $64. 196 chars is 65.3% of the 300 cap, no trailing newline.
+// Revised: invalidation named as a daily close (checkable level), not an
+// intraday wick, so the call can be scored unambiguously.
 // Premise checked: SOL price-call levels ($69/$64/$62.75) are new in
 // used-premises.md; our earlier BTC calls used $54,150/$51,035/$51,000.
 const ENTRY =
